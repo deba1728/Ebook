@@ -1,0 +1,46 @@
+﻿
+> ppd-ebook@1.0.0 build
+> next build
+
+  Γû▓ Next.js 14.2.35
+  - Environments: .env
+
+   Creating an optimized production build ...
+ Γ£ô Compiled successfully
+   Linting and checking validity of types ...
+node.exe : Failed to compile.
+At C:\Program 
+Files\nodejs\npm.ps1:29 char:3
++   & $NODE_EXE $NPM_CLI_JS $args
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : No 
+   tSpecified: (Failed to compi  
+  le.:String) [], RemoteExcept   
+ ion
+    + FullyQualifiedErrorId : Na 
+   tiveCommandError
+ 
+
+./src/lib/auth.ts:27:16
+Type error: Invalid module name 
+in augmentation, module 
+'next-auth/jwt' cannot be found.
+
+[0m [90m 25 |[39m }[0m
+[0m [90m 26 |[39m[0m
+[0m[31m[1m>[22m[39m[90m 27 
+|[39m declare module 
+[32m"next-auth/jwt"[39m {[0m
+[0m [90m    |[39m             
+   [31m[1m^[22m[39m[0m
+[0m [90m 28 |[39m   
+[36minterface[39m 
+[33mJWT[39m {[0m
+[0m [90m 29 |[39m     
+id[33m:[39m 
+string[33m;[39m[0m
+[0m [90m 30 |[39m     
+role[33m:[39m 
+[33mUserRole[39m[33m;[39m[0m
+Next.js build worker exited with 
+code: 1 and signal: null

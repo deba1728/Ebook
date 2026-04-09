@@ -1,0 +1,386 @@
+﻿
+> ppd-ebook@1.0.0 build
+> next build
+
+  Γû▓ Next.js 14.2.35
+  - Environments: .env
+
+   Creating an optimized production build ...
+ Γ£ô Compiled successfully
+   Linting and checking validity of types ...
+   Collecting page data ...
+   Generating static pages (0/35) ...
+node.exe : List fines error: n 
+[Error]: Dynamic server usage: 
+Route /api/fines couldn't be 
+rendered statically because it 
+used `headers`. See more info 
+here: https://nextjs.org/docs/mes
+sages/dynamic-server-error
+At C:\Program 
+Files\nodejs\npm.ps1:29 char:3
++   & $NODE_EXE $NPM_CLI_JS $args
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : No 
+   tSpecified: (List fines erro  
+  ...ic-server-error:String) [   
+ ], RemoteException
+    + FullyQualifiedErrorId : Na 
+   tiveCommandError
+ 
+    at l (C:\Users\91700\Desktop\
+PPD-Ebook\.next\server\chunks\927
+6.js:1:37220)
+    at d (C:\Users\91700\Desktop\
+PPD-Ebook\.next\server\chunks\258
+.js:1:1340)
+    at C:\Users\91700\Desktop\PPD
+-Ebook\.next\server\chunks\258.js
+:404:60492
+    at c (C:\Users\91700\Desktop\
+PPD-Ebook\.next\server\app\api\me
+mbers\route.js:1:4223)
+    at b (C:\Users\91700\Desktop\
+PPD-Ebook\.next\server\app\api\me
+mbers\route.js:1:4418)
+    at d (C:\Users\91700\Desktop\
+PPD-Ebook\.next\server\app\api\fi
+nes\route.js:1:888)
+    at C:\Users\91700\Desktop\PPD
+-Ebook\node_modules\next\dist\com
+piled\next-server\app-route.runti
+me.prod.js:6:38417
+    at C:\Users\91700\Desktop\PPD
+-Ebook\node_modules\next\dist\ser
+ver\lib\trace\tracer.js:140:36
+    at NoopContextManager.with (C
+:\Users\91700\Desktop\PPD-Ebook\n
+ode_modules\next\dist\compiled\@o
+pentelemetry\api\index.js:1:7062)
+    at ContextAPI.with (C:\Users\
+91700\Desktop\PPD-Ebook\node_modu
+les\next\dist\compiled\@opentelem
+etry\api\index.js:1:518) {
+  description: "Route /api/fines 
+couldn't be rendered statically 
+because it used `headers`. See 
+more info here: https://nextjs.or
+g/docs/messages/dynamic-server-er
+ror",
+  digest: 'DYNAMIC_SERVER_USAGE'
+}
+List transactions error: n 
+[Error]: Dynamic server usage: 
+Route /api/transactions couldn't 
+be rendered statically because 
+it used `headers`. See more info 
+here: https://nextjs.org/docs/mes
+sages/dynamic-server-error
+    at l (C:\Users\91700\Desktop\
+PPD-Ebook\.next\server\chunks\927
+6.js:1:37220)
+    at d (C:\Users\91700\Desktop\
+PPD-Ebook\.next\server\chunks\258
+.js:1:1340)
+    at C:\Users\91700\Desktop\PPD
+-Ebook\.next\server\chunks\258.js
+:404:60492
+    at m (C:\Users\91700\Desktop\
+PPD-Ebook\.next\server\app\api\tr
+ansactions\route.js:1:3306)
+    at g (C:\Users\91700\Desktop\
+PPD-Ebook\.next\server\app\api\tr
+ansactions\route.js:1:3501)
+    at d (C:\Users\91700\Desktop\
+PPD-Ebook\.next\server\app\api\tr
+ansactions\route.js:1:888)
+    at C:\Users\91700\Desktop\PPD
+-Ebook\node_modules\next\dist\com
+piled\next-server\app-route.runti
+me.prod.js:6:38417
+    at C:\Users\91700\Desktop\PPD
+-Ebook\node_modules\next\dist\ser
+ver\lib\trace\tracer.js:140:36
+    at NoopContextManager.with (C
+:\Users\91700\Desktop\PPD-Ebook\n
+ode_modules\next\dist\compiled\@o
+pentelemetry\api\index.js:1:7062)
+    at ContextAPI.with (C:\Users\
+91700\Desktop\PPD-Ebook\node_modu
+les\next\dist\compiled\@opentelem
+etry\api\index.js:1:518) {
+  description: "Route 
+/api/transactions couldn't be 
+rendered statically because it 
+used `headers`. See more info 
+here: https://nextjs.org/docs/mes
+sages/dynamic-server-error",
+  digest: 'DYNAMIC_SERVER_USAGE'
+}
+Book search error: B [Error]: 
+Dynamic server usage: Route 
+/api/books/search couldn't be 
+rendered statically because it 
+used `request.url`. See more 
+info here: https://nextjs.org/doc
+s/messages/dynamic-server-error
+    at V (C:\Users\91700\Desktop\
+PPD-Ebook\node_modules\next\dist\
+compiled\next-server\app-route.ru
+ntime.prod.js:6:21778)
+    at Object.get (C:\Users\91700
+\Desktop\PPD-Ebook\node_modules\n
+ext\dist\compiled\next-server\app
+-route.runtime.prod.js:6:29465)
+    at c (C:\Users\91700\Desktop\
+PPD-Ebook\.next\server\app\api\bo
+oks\search\route.js:1:556)
+    at C:\Users\91700\Desktop\PPD
+-Ebook\node_modules\next\dist\com
+piled\next-server\app-route.runti
+me.prod.js:6:38417
+    at C:\Users\91700\Desktop\PPD
+-Ebook\node_modules\next\dist\ser
+ver\lib\trace\tracer.js:140:36
+    at NoopContextManager.with (C
+:\Users\91700\Desktop\PPD-Ebook\n
+ode_modules\next\dist\compiled\@o
+pentelemetry\api\index.js:1:7062)
+    at ContextAPI.with (C:\Users\
+91700\Desktop\PPD-Ebook\node_modu
+les\next\dist\compiled\@opentelem
+etry\api\index.js:1:518)
+    at 
+NoopTracer.startActiveSpan (C:\Us
+ers\91700\Desktop\PPD-Ebook\node_
+modules\next\dist\compiled\@opent
+elemetry\api\index.js:1:18093)
+    at 
+ProxyTracer.startActiveSpan (C:\U
+sers\91700\Desktop\PPD-Ebook\node
+_modules\next\dist\compiled\@open
+telemetry\api\index.js:1:18854)
+    at C:\Users\91700\Desktop\PPD
+-Ebook\node_modules\next\dist\ser
+ver\lib\trace\tracer.js:122:103 {
+  description: "Route 
+/api/books/search couldn't be 
+rendered statically because it 
+used `request.url`. See more 
+info here: https://nextjs.org/doc
+s/messages/dynamic-server-error",
+  digest: 'DYNAMIC_SERVER_USAGE'
+}
+Cron overdue check error: B 
+[Error]: Dynamic server usage: 
+Route /api/cron/overdue-check 
+couldn't be rendered statically 
+because it used 
+`request.headers`. See more info 
+here: https://nextjs.org/docs/mes
+sages/dynamic-server-error
+    at V (C:\Users\91700\Desktop\
+PPD-Ebook\node_modules\next\dist\
+compiled\next-server\app-route.ru
+ntime.prod.js:6:21778)
+    at Object.get (C:\Users\91700
+\Desktop\PPD-Ebook\node_modules\n
+ext\dist\compiled\next-server\app
+-route.runtime.prod.js:6:29465)
+    at d (C:\Users\91700\Desktop\
+PPD-Ebook\.next\server\app\api\cr
+on\overdue-check\route.js:1:546)
+    at C:\Users\91700\Desktop\PPD
+-Ebook\node_modules\next\dist\com
+piled\next-server\app-route.runti
+me.prod.js:6:38417
+    at C:\Users\91700\Desktop\PPD
+-Ebook\node_modules\next\dist\ser
+ver\lib\trace\tracer.js:140:36
+    at NoopContextManager.with (C
+:\Users\91700\Desktop\PPD-Ebook\n
+ode_modules\next\dist\compiled\@o
+pentelemetry\api\index.js:1:7062)
+    at ContextAPI.with (C:\Users\
+91700\Desktop\PPD-Ebook\node_modu
+les\next\dist\compiled\@opentelem
+etry\api\index.js:1:518)
+    at 
+NoopTracer.startActiveSpan (C:\Us
+ers\91700\Desktop\PPD-Ebook\node_
+modules\next\dist\compiled\@opent
+elemetry\api\index.js:1:18093)
+    at 
+ProxyTracer.startActiveSpan (C:\U
+sers\91700\Desktop\PPD-Ebook\node
+_modules\next\dist\compiled\@open
+telemetry\api\index.js:1:18854)
+    at C:\Users\91700\Desktop\PPD
+-Ebook\node_modules\next\dist\ser
+ver\lib\trace\tracer.js:122:103 {
+  description: "Route 
+/api/cron/overdue-check couldn't 
+be rendered statically because 
+it used `request.headers`. See 
+more info here: https://nextjs.or
+g/docs/messages/dynamic-server-er
+ror",
+  digest: 'DYNAMIC_SERVER_USAGE'
+}
+   Generating static pages (8/35) 
+Report error: n [Error]: Dynamic 
+server usage: Route /api/reports 
+couldn't be rendered statically 
+because it used `headers`. See 
+more info here: https://nextjs.or
+g/docs/messages/dynamic-server-er
+ror
+    at l (C:\Users\91700\Desktop\
+PPD-Ebook\.next\server\chunks\927
+6.js:1:37220)
+    at d (C:\Users\91700\Desktop\
+PPD-Ebook\.next\server\chunks\258
+.js:1:1340)
+    at C:\Users\91700\Desktop\PPD
+-Ebook\.next\server\chunks\258.js
+:404:60492
+    at m (C:\Users\91700\Desktop\
+PPD-Ebook\.next\server\app\api\pu
+rchases\orders\[id]\route.js:1:50
+04)
+    at E (C:\Users\91700\Desktop\
+PPD-Ebook\.next\server\app\api\pu
+rchases\orders\[id]\route.js:1:50
+60)
+    at c (C:\Users\91700\Desktop\
+PPD-Ebook\.next\server\app\api\re
+ports\route.js:1:882)
+    at C:\Users\91700\Desktop\PPD
+-Ebook\node_modules\next\dist\com
+piled\next-server\app-route.runti
+me.prod.js:6:38417
+    at C:\Users\91700\Desktop\PPD
+-Ebook\node_modules\next\dist\ser
+ver\lib\trace\tracer.js:140:36
+    at NoopContextManager.with (C
+:\Users\91700\Desktop\PPD-Ebook\n
+ode_modules\next\dist\compiled\@o
+pentelemetry\api\index.js:1:7062)
+    at ContextAPI.with (C:\Users\
+91700\Desktop\PPD-Ebook\node_modu
+les\next\dist\compiled\@opentelem
+etry\api\index.js:1:518) {
+  description: "Route 
+/api/reports couldn't be 
+rendered statically because it 
+used `headers`. See more info 
+here: https://nextjs.org/docs/mes
+sages/dynamic-server-error",
+  digest: 'DYNAMIC_SERVER_USAGE'
+}
+   Generating static pages (17/35) 
+List notifications error: n 
+[Error]: Dynamic server usage: 
+Route /api/notifications 
+couldn't be rendered statically 
+because it used `headers`. See 
+more info here: https://nextjs.or
+g/docs/messages/dynamic-server-er
+ror
+    at l (C:\Users\91700\Desktop\
+PPD-Ebook\.next\server\chunks\927
+6.js:1:37220)
+    at d (C:\Users\91700\Desktop\
+PPD-Ebook\.next\server\chunks\258
+.js:1:1340)
+    at C:\Users\91700\Desktop\PPD
+-Ebook\.next\server\chunks\258.js
+:404:60492
+    at p (C:\Users\91700\Desktop\
+PPD-Ebook\.next\server\app\api\tr
+ansactions\issue\route.js:1:4446)
+    at _ (C:\Users\91700\Desktop\
+PPD-Ebook\.next\server\app\api\tr
+ansactions\issue\route.js:1:4641)
+    at l (C:\Users\91700\Desktop\
+PPD-Ebook\.next\server\app\api\no
+tifications\route.js:1:898)
+    at C:\Users\91700\Desktop\PPD
+-Ebook\node_modules\next\dist\com
+piled\next-server\app-route.runti
+me.prod.js:6:38417
+    at C:\Users\91700\Desktop\PPD
+-Ebook\node_modules\next\dist\ser
+ver\lib\trace\tracer.js:140:36
+    at NoopContextManager.with (C
+:\Users\91700\Desktop\PPD-Ebook\n
+ode_modules\next\dist\compiled\@o
+pentelemetry\api\index.js:1:7062)
+    at ContextAPI.with (C:\Users\
+91700\Desktop\PPD-Ebook\node_modu
+les\next\dist\compiled\@opentelem
+etry\api\index.js:1:518) {
+  description: "Route 
+/api/notifications couldn't be 
+rendered statically because it 
+used `headers`. See more info 
+here: https://nextjs.org/docs/mes
+sages/dynamic-server-error",
+  digest: 'DYNAMIC_SERVER_USAGE'
+}
+   Generating static pages (26/35) 
+ Γ£ô Generating static pages (35/35)
+   Finalizing page optimization ...
+   Collecting build traces ...
+
+Route (app)                              Size     First Load JS
+Γöî Γùï /                                    2.01 kB        98.7 kB
+Γö£ Γùï /_not-found                          876 B          88.4 kB
+Γö£ Γùï /admin                               108 kB          195 kB
+Γö£ Γùï /admin/books                         4.29 kB         101 kB
+Γö£ Γùï /admin/fines                         2.96 kB        99.8 kB
+Γö£ Γùï /admin/inventory                     3.43 kB         100 kB
+Γö£ Γùï /admin/members                       4.16 kB         101 kB
+Γö£ Γùï /admin/purchases                     4.3 kB          101 kB
+Γö£ Γùï /admin/reports                       3.33 kB        90.9 kB
+Γö£ Γùï /admin/transactions                  4.02 kB         101 kB
+Γö£ ╞Æ /api/auth/[...nextauth]              0 B                0 B
+Γö£ ╞Æ /api/auth/register                   0 B                0 B
+Γö£ ╞Æ /api/books                           0 B                0 B
+Γö£ ╞Æ /api/books/[id]                      0 B                0 B
+Γö£ ╞Æ /api/books/search                    0 B                0 B
+Γö£ ╞Æ /api/categories                      0 B                0 B
+Γö£ ╞Æ /api/cron/overdue-check              0 B                0 B
+Γö£ ╞Æ /api/fines                           0 B                0 B
+Γö£ ╞Æ /api/fines/[id]                      0 B                0 B
+Γö£ ╞Æ /api/inventory                       0 B                0 B
+Γö£ ╞Æ /api/members                         0 B                0 B
+Γö£ ╞Æ /api/members/[id]                    0 B                0 B
+Γö£ ╞Æ /api/notifications                   0 B                0 B
+Γö£ ╞Æ /api/purchases/orders                0 B                0 B
+Γö£ ╞Æ /api/purchases/orders/[id]           0 B                0 B
+Γö£ ╞Æ /api/purchases/suppliers             0 B                0 B
+Γö£ ╞Æ /api/purchases/suppliers/[id]        0 B                0 B
+Γö£ ╞Æ /api/reports                         0 B                0 B
+Γö£ ╞Æ /api/transactions                    0 B                0 B
+Γö£ ╞Æ /api/transactions/issue              0 B                0 B
+Γö£ ╞Æ /api/transactions/renew              0 B                0 B
+Γö£ ╞Æ /api/transactions/return             0 B                0 B
+Γö£ Γùï /login                               2.46 kB         112 kB
+Γö£ Γùï /register                            2.88 kB         109 kB
+Γö£ Γùï /student                             2.73 kB         103 kB
+Γö£ Γùï /student/books                       3.49 kB          91 kB
+Γö£ Γùï /student/fines                       2.35 kB        89.9 kB
+Γö£ Γùï /student/history                     2.98 kB        99.8 kB
+Γöö Γùï /student/notifications               2.6 kB         99.4 kB
++ First Load JS shared by all            87.5 kB
+  Γö£ chunks/117-10b84f009baa85ee.js       31.9 kB
+  Γö£ chunks/fd9d1056-707855ec5c127a0f.js  53.6 kB
+  Γöö other shared chunks (total)          2 kB
+
+
+╞Æ Middleware                             105 kB
+
+Γùï  (Static)   prerendered as static content
+╞Æ  (Dynamic)  server-rendered on demand
+

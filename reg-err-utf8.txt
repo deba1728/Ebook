@@ -1,0 +1,60 @@
+﻿node : ERROR: PrismaClientInit
+ializationError: 
+At line:1 char:1
++ node test-reg.js > 
+reg-err.txt 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~
+    + CategoryInfo          : 
+No    tSpecified: (ERROR: 
+PrismaCl    
+ientInitializationError: :St  
+  ring) [], RemoteException
+    + FullyQualifiedErrorId : 
+Na    tiveCommandError
+ 
+Invalid 
+`prisma.user.create()` 
+invocation in
+C:\Users\91700\Desktop\PPD-Ebo
+ok\test-reg.js:11:36
+
+   8 const passwordHash = 
+await bcrypt.hash('Test1234', 
+12);
+   9 const membershipId = 
+'LIB-24-' + Math.random().toSt
+ring(36).substring(2, 
+8).toUpperCase();
+  10 
+ΓåÆ 11 const user = await 
+prisma.user.create(
+Can't reach database server 
+at `localhost:5432`
+
+Please make sure your 
+database server is running at 
+`localhost:5432`.
+    at $n.handleRequestError (
+C:\Users\91700\Desktop\PPD-Ebo
+ok\node_modules\@prisma\client
+\runtime\library.js:121:7615)
+    at 
+$n.handleAndLogRequestError (C
+:\Users\91700\Desktop\PPD-Eboo
+k\node_modules\@prisma\client\
+runtime\library.js:121:6623)
+    at $n.request (C:\Users\91
+700\Desktop\PPD-Ebook\node_mod
+ules\@prisma\client\runtime\li
+brary.js:121:6307)
+    at async l (C:\Users\91700
+\Desktop\PPD-Ebook\node_module
+s\@prisma\client\runtime\libra
+ry.js:130:9633)
+    at async main (C:\Users\91
+700\Desktop\PPD-Ebook\test-reg
+.js:11:18) {
+  clientVersion: '5.22.0',
+  errorCode: undefined
+}
