@@ -28,7 +28,7 @@ export async function GET(req: NextRequest) {
 
     // Filter by specific user (admin)
     const userId = searchParams.get("userId");
-    if (userId && user.role === "ADMIN") {
+    if (userId && (user.role === "ADMIN" || user.role === "LIBRARIAN")) {
       where.userId = userId;
     }
 

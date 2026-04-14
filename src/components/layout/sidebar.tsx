@@ -36,7 +36,7 @@ export function Sidebar() {
   const [collapsed, setCollapsed] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
 
-  const isAdmin = session?.user?.role === "ADMIN";
+  const isAdmin = session?.user?.role === "ADMIN" || session?.user?.role === "LIBRARIAN";
   const links = isAdmin ? adminLinks : studentLinks;
 
   useEffect(() => { setMobileOpen(false); }, [pathname]);
@@ -83,8 +83,8 @@ export function Sidebar() {
               <Link key={link.href} href={link.href} className={cn(
                 "flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm font-medium transition-all duration-200 group",
                 isActive
-                  ? "bg-sidebar-active text-white shadow-lg shadow-primary/20"
-                  : "text-sidebar-foreground/70 hover:text-sidebar-foreground hover:bg-white/5"
+                  ? "bg-primary/10 text-primary border-l-2 border-primary pl-2.5 shadow-[inset_0px_2px_12px_rgba(0,0,0,0.02)]"
+                  : "text-sidebar-foreground/70 hover:text-sidebar-foreground hover:bg-black/5 dark:hover:bg-white/5"
               )}>
                 <link.icon className={cn("h-[18px] w-[18px] shrink-0", isActive && "drop-shadow-lg")} />
                 {!collapsed && <span className="animate-fade-in">{link.label}</span>}

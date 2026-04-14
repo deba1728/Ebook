@@ -88,7 +88,7 @@ export async function POST(req: NextRequest) {
           issueDate: new Date(),
           dueDate: newDueDate,
           status: "ACTIVE",
-          issuedById: user.role === "ADMIN" ? user.id : null,
+          issuedById: (user.role === "ADMIN" || user.role === "LIBRARIAN") ? user.id : null,
           notes: `Renewal ${renewalCount + 1} of ${APP_CONFIG.MAX_RENEWALS}`,
         },
         include: {

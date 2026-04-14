@@ -39,30 +39,18 @@ export default function LoginPage() {
   return (
     <div className="min-h-screen flex bg-background">
       {/* Left side - branding */}
-      <div className="hidden lg:flex flex-1 items-center justify-center bg-gradient-to-br from-primary/10 via-background to-primary/5 relative overflow-hidden">
-        <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_50%,hsl(var(--primary)/0.08),transparent_70%)]" />
+      <div className="hidden lg:flex flex-1 items-center justify-center relative overflow-hidden bg-primary">
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_50%,rgba(255,255,255,0.15),transparent_60%)]" />
         <div className="relative z-10 text-center px-12">
-          <div className="inline-flex items-center justify-center w-20 h-20 rounded-2xl bg-primary/20 mb-8">
-            <Library className="h-10 w-10 text-primary" />
+          <div className="inline-flex items-center justify-center w-20 h-20 rounded-2xl bg-white/10 backdrop-blur-xl mb-8 border border-white/20 shadow-2xl">
+            <Library className="h-10 w-10 text-white" />
           </div>
-          <h1 className="text-4xl font-bold mb-4">
-            <span className="gradient-text">PPD E-Book</span>
+          <h1 className="text-4xl font-extrabold mb-4 text-white tracking-tight">
+            PPD E-Book
           </h1>
-          <p className="text-lg text-muted-foreground max-w-md">
-            Complete library management system for efficient book tracking, lending, and inventory management.
+          <p className="text-lg text-white/80 max-w-md font-light leading-relaxed">
+            A precise, beautifully engineered minimal operating system for library governance and inventory tracking.
           </p>
-          <div className="mt-12 grid grid-cols-3 gap-6 text-center">
-            {[
-              { value: "10K+", label: "Books" },
-              { value: "2K+", label: "Members" },
-              { value: "99.9%", label: "Uptime" },
-            ].map((stat) => (
-              <div key={stat.label} className="glass-card p-4">
-                <p className="text-2xl font-bold text-primary">{stat.value}</p>
-                <p className="text-xs text-muted-foreground">{stat.label}</p>
-              </div>
-            ))}
-          </div>
         </div>
       </div>
 
@@ -82,9 +70,9 @@ export default function LoginPage() {
           <form onSubmit={handleSubmit} className="space-y-5">
             <div className="space-y-2">
               <label className="label" htmlFor="email">Email</label>
-              <div className="relative">
-                <Mail className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-muted-foreground" />
-                <input id="email" type="email" value={email} onChange={(e) => setEmail(e.target.value)} className="input-field pl-10" placeholder="admin@library.com" required />
+              <div className="relative group">
+                <Mail className="absolute left-3.5 top-1/2 -translate-y-1/2 h-4 w-4 text-muted-foreground/60 transition-colors group-focus-within:text-primary" />
+                <input id="email" type="email" value={email} onChange={(e) => setEmail(e.target.value)} className="input-field pl-10 h-12 shadow-sm rounded-xl focus:bg-background" placeholder="Email address" required />
               </div>
             </div>
 
@@ -107,16 +95,8 @@ export default function LoginPage() {
 
           <p className="text-center text-sm text-muted-foreground mt-8">
             Don&apos;t have an account?{" "}
-            <Link href="/register" className="text-primary hover:underline font-medium">Sign up</Link>
+            <Link href="/register" className="text-primary hover:text-primary/80 transition-colors font-medium">Sign up instead</Link>
           </p>
-
-          <div className="mt-8 p-4 rounded-lg bg-muted/50 border border-border">
-            <p className="text-xs font-medium text-muted-foreground mb-2">Demo Credentials</p>
-            <div className="space-y-1 text-xs text-muted-foreground">
-              <p><span className="font-medium text-foreground">Admin:</span> admin@library.com / Admin@123</p>
-              <p><span className="font-medium text-foreground">Student:</span> aarav@student.com / Student@123</p>
-            </div>
-          </div>
         </div>
       </div>
     </div>

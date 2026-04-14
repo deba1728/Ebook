@@ -117,7 +117,7 @@ export async function getSessionUser() {
 export async function requireAdmin() {
   const user = await getSessionUser();
   if (!user) throw new Error("Unauthorized");
-  if (user.role !== "ADMIN") throw new Error("Forbidden: Admin required");
+  if (user.role !== "ADMIN" && user.role !== "LIBRARIAN") throw new Error("Forbidden: Admin required");
   return user;
 }
 
